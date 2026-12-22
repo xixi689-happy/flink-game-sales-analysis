@@ -1,0 +1,13 @@
+Genre,GameCount,AvgSales
+Platform,875,0.9476
+Shooter,1282,0.8005
+Role-Playing,1470,0.6285
+Racing,1225,0.5933
+Sports,2304,0.5682
+Fighting,836,0.5312
+Action,3251,0.5299
+Misc,1686,0.4685
+Simulation,848,0.4599
+Puzzle,570,0.4249
+Strategy,670,0.2586
+Adventure,1274,0.1841

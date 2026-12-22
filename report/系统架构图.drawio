@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net" version="24.0.0">
+  <diagram name="系统总体技术架构" id="arch-1">
+    <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="n1" value="数据获取&#10;Video Game Sales 原始数据集&#10;(16,598 条记录)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E5EAA;fontColor=#FFFFFF;strokeColor=#2E5EAA;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="200" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="数据预处理&#10;Python + pandas&#10;缺失值/重复值清洗&#10;类型转换、格式统一" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4E8FD9;fontColor=#FFFFFF;strokeColor=#4E8FD9;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="290" y="180" width="200" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="分布式存储&#10;Hadoop HDFS&#10;cleaned_vgsales.csv&#10;(| 分隔符)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#21A6A6;fontColor=#FFFFFF;strokeColor=#21A6A6;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="540" y="180" width="200" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="Flink 分布式分析&#10;Flink 1.17 DataStream&#10;8 项统计任务&#10;map/keyBy/reduce/TopN" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5A623;fontColor=#FFFFFF;strokeColor=#F5A623;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="790" y="180" width="200" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="可视化与结论&#10;matplotlib / wordcloud&#10;10 类分析图表&#10;市场与偏好洞察" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7E6BC4;fontColor=#FFFFFF;strokeColor=#7E6BC4;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="180" width="200" height="170" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#555555;" edge="1" parent="1" source="n1" target="n2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#555555;" edge="1" parent="1" source="n2" target="n3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#555555;" edge="1" parent="1" source="n3" target="n4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#555555;" edge="1" parent="1" source="n4" target="n5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="title" value="基于 Flink 的电子游戏数据处理与分析 —— 总体技术架构" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#1F2D3D;" vertex="1" parent="1">
+          <mxGeometry x="300" y="60" width="680" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
